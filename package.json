@@ -1,0 +1,59 @@
+{
+  "name": "lsmforge",
+  "version": "1.0.0",
+  "description": "Interactive LSM-Tree Storage Engine & Compaction Workbench with real WAL, SkipList MemTable, Prefix-Compressed SSTables, Bloom Filters, MVCC Snapshots, Leveled & Size-Tiered Compaction, and RUM Amplification Analytics.",
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "author": "Liam",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/birthdates/lsmforge.git"
+  },
+  "keywords": [
+    "lsm-tree",
+    "storage-engine",
+    "database-internals",
+    "rocksdb",
+    "compaction",
+    "bloom-filter",
+    "skiplist",
+    "wal",
+    "mvcc",
+    "sstable",
+    "visualizer",
+    "benchmark"
+  ],
+  "bin": {
+    "lsmforge": "./src/cli/index.ts"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "cli:demo": "tsx src/cli/index.ts demo",
+    "cli:bench": "tsx src/cli/index.ts bench",
+    "cli:inspect": "tsx src/cli/index.ts inspect"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

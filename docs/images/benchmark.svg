@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" width="920" height="270">
+  <rect width="920" height="270" rx="14" fill="#080b10" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="28" y="34" fill="#e6edf3" font-family="Inter, -apple-system, sans-serif" font-size="16" font-weight="700">Measured RUM Conjecture Tradeoffs (600 ops, seed 2026)</text>
+  <text x="28" y="53" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">Generated directly by: npm run cli:bench</text>
+
+  <!-- Legend -->
+  <rect x="684" y="24" width="12" height="12" rx="3" fill="#22d3ee"/>
+  <text x="702" y="34" fill="#e6edf3" font-family="Inter, sans-serif" font-size="12">Leveled</text>
+  <rect x="772" y="24" width="12" height="12" rx="3" fill="#a78bfa"/>
+  <text x="790" y="34" fill="#e6edf3" font-family="Inter, sans-serif" font-size="12">Size-Tiered</text>
+
+  <!-- Card 1: Write Amp -->
+  <rect x="28" y="76" width="278" height="168" rx="10" fill="#111824" stroke="#1e293b"/>
+  <text x="44" y="100" fill="#e6edf3" font-family="Inter, sans-serif" font-size="13" font-weight="600">Write Amplification (lower = better)</text>
+  <text x="44" y="130" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="10.5">mixed-ycsb</text>
+  <rect x="130" y="119" width="126" height="10" rx="3" fill="#22d3ee"/>
+  <text x="262" y="128" fill="#22d3ee" font-family="JetBrains Mono, monospace" font-size="10">5.56x</text>
+  <rect x="130" y="133" width="91" height="10" rx="3" fill="#a78bfa"/>
+  <text x="227" y="142" fill="#a78bfa" font-family="JetBrains Mono, monospace" font-size="10">4.01x</text>
+
+  <text x="44" y="176" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="10.5">random-write</text>
+  <rect x="130" y="165" width="133" height="10" rx="3" fill="#22d3ee"/>
+  <text x="268" y="174" fill="#22d3ee" font-family="JetBrains Mono, monospace" font-size="10">5.88x</text>
+  <rect x="130" y="179" width="90" height="10" rx="3" fill="#a78bfa"/>
+  <text x="226" y="188" fill="#a78bfa" font-family="JetBrains Mono, monospace" font-size="10">3.97x</text>
+
+  <text x="44" y="220" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="10.5">read-heavy</text>
+  <rect x="130" y="209" width="97" height="10" rx="3" fill="#22d3ee"/>
+  <text x="233" y="218" fill="#22d3ee" font-family="JetBrains Mono, monospace" font-size="10">4.27x</text>
+  <rect x="130" y="223" width="72" height="10" rx="3" fill="#a78bfa"/>
+  <text x="208" y="232" fill="#a78bfa" font-family="JetBrains Mono, monospace" font-size="10">3.17x</text>
+
+  <!-- Card 2: Space Amp -->
+  <rect x="321" y="76" width="278" height="168" rx="10" fill="#111824" stroke="#1e293b"/>
+  <text x="337" y="100" fill="#e6edf3" font-family="Inter, sans-serif" font-size="13" font-weight="600">Space Amplification (lower = better)</text>
+  <text x="337" y="130" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="10.5">mixed-ycsb</text>
+  <rect x="427" y="119" width="48" height="10" rx="3" fill="#22d3ee"/>
+  <text x="481" y="128" fill="#22d3ee" font-family="JetBrains Mono, monospace" font-size="10">1.54x</text>
+  <rect x="427" y="133" width="61" height="10" rx="3" fill="#a78bfa"/>
+  <text x="494" y="142" fill="#a78bfa" font-family="JetBrains Mono, monospace" font-size="10">1.96x</text>
+
+  <text x="337" y="176" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="10.5">overwrite-hot</text>
+  <rect x="427" y="165" width="37" height="10" rx="3" fill="#22d3ee"/>
+  <text x="470" y="174" fill="#22d3ee" font-family="JetBrains Mono, monospace" font-size="10">1.18x</text>
+  <rect x="427" y="179" width="132" height="10" rx="3" fill="#a78bfa"/>
+  <text x="565" y="188" fill="#a78bfa" font-family="JetBrains Mono, monospace" font-size="10">4.25x</text>
+
+  <text x="337" y="220" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="10.5">read-heavy</text>
+  <rect x="427" y="209" width="46" height="10" rx="3" fill="#22d3ee"/>
+  <text x="479" y="218" fill="#22d3ee" font-family="JetBrains Mono, monospace" font-size="10">1.50x</text>
+  <rect x="427" y="223" width="56" height="10" rx="3" fill="#a78bfa"/>
+  <text x="489" y="232" fill="#a78bfa" font-family="JetBrains Mono, monospace" font-size="10">1.80x</text>
+
+  <!-- Card 3: Read Amp -->
+  <rect x="614" y="76" width="278" height="168" rx="10" fill="#111824" stroke="#1e293b"/>
+  <text x="630" y="100" fill="#e6edf3" font-family="Inter, sans-serif" font-size="13" font-weight="600">Read Amp (SST/read, lower = better)</text>
+  <text x="630" y="130" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="10.5">mixed-ycsb</text>
+  <rect x="720" y="119" width="84" height="10" rx="3" fill="#22d3ee"/>
+  <text x="810" y="128" fill="#22d3ee" font-family="JetBrains Mono, monospace" font-size="10">4.02</text>
+  <rect x="720" y="133" width="104" height="10" rx="3" fill="#a78bfa"/>
+  <text x="830" y="142" fill="#a78bfa" font-family="JetBrains Mono, monospace" font-size="10">4.95</text>
+
+  <text x="630" y="176" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="10.5">random-write</text>
+  <rect x="720" y="165" width="103" height="10" rx="3" fill="#22d3ee"/>
+  <text x="829" y="174" fill="#22d3ee" font-family="JetBrains Mono, monospace" font-size="10">4.93</text>
+  <rect x="720" y="179" width="126" height="10" rx="3" fill="#a78bfa"/>
+  <text x="852" y="188" fill="#a78bfa" font-family="JetBrains Mono, monospace" font-size="10">6.01</text>
+
+  <text x="630" y="220" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="10.5">read-heavy</text>
+  <rect x="720" y="209" width="55" height="10" rx="3" fill="#22d3ee"/>
+  <text x="781" y="218" fill="#22d3ee" font-family="JetBrains Mono, monospace" font-size="10">2.64</text>
+  <rect x="720" y="223" width="58" height="10" rx="3" fill="#a78bfa"/>
+  <text x="784" y="232" fill="#a78bfa" font-family="JetBrains Mono, monospace" font-size="10">2.78</text>
+</svg>
